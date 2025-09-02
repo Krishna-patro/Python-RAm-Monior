@@ -1,0 +1,17 @@
+# Python RAM Usage Monitor
+
+This project demonstrates how to monitor system memory usage using the **`psutil`** library in Python. It's a cross-platform solution that provides a simple and effective way to get real-time information about your computer's RAM.
+
+## Features
+- Displays total, used, and free RAM in gigabytes (GB).
+- Shows the percentage of used RAM.
+
+## Installation
+1. Clone this repository.
+2. Install the required library:
+   ```
+   pip install -r requirements.txt
+   ```
+
+## Usage
+Run the script from your terminal:
